@@ -10,6 +10,8 @@ import {
 
 import type { Route } from "./+types/root";
 import "./app.css";
+import "~/i18n";
+import { LanguageSwitcher } from "~/components/LanguageSwitcher";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -32,7 +34,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 export default function App() {
   return (
     <div className="min-h-screen">
-      <nav className="bg-gray-800 text-white px-6 py-3 flex gap-4">
+      <nav className="bg-gray-800 text-white px-6 py-3 flex gap-4 items-center">
         <NavLink
           to="/"
           end
@@ -46,6 +48,7 @@ export default function App() {
         >
           About
         </NavLink>
+        <LanguageSwitcher />
       </nav>
       <main className="p-6">
         <Outlet />

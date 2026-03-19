@@ -1,0 +1,6 @@
+main:
+  TITLE: "メインページ"
+  DESCRIPTION: "メインページの説明"
+about:
+  TITLE: "アバウトページ"
+  DESCRIPTION: "アバウトページの説明"
